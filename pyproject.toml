@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "osint-footprint-checker"
-version = "0.1.0"
+version = "0.1.1"
 description = "Score your own asset's public exposure from a snapshot"
 readme = "README.md"
 requires-python = ">=3.11"
